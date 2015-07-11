@@ -1,1 +1,3 @@
-Welcome to dvincent's code wiki!
+Welcome to a code wiki!
+
+[[Safari|Safari]]
