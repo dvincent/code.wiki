@@ -1,3 +1,3 @@
 Welcome to a code wiki!
 
-[[Safari|Safari]]
+[[Reduced Security in Safari|Reduced Security in Safari]]
