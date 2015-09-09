@@ -5,4 +5,4 @@ On [Mac OS X Lion](Mac OS X Lion), it seems Apple are no longer providing securi
 Refer 
  - https://en.wikipedia.org/wiki/Safari_version_history
  - https://support.apple.com/en-gb/ht204950
- - file://Applications/Google%20Chrome.App
+ - file:///Applications/Google%20Chrome.app
